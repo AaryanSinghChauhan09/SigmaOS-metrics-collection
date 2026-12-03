@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-metrics-collection: metrics collection component model.
 //!
 //! Real implementation: metrics, events, validation, deterministic storage.

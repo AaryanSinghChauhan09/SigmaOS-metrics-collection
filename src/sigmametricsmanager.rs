@@ -3,7 +3,7 @@ use alloc::string::{String, ToString};
 use alloc::vec::Vec;
 
 /// Metrics manager for system metrics collection and reporting
-/// Inspired by Linux monitoring tools (prometheus, collectd, telegraf)
+/// SigmaOS-native component
 #[derive(Debug, Clone)]
 pub struct MetricsManager {
     metrics: Vec<Metric>,
