@@ -1,5 +1,7 @@
 //! metrics-collection — backend-dispatch library.
 #![forbid(unsafe_code)]
+pub mod sigmametricsmanager;
+
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
