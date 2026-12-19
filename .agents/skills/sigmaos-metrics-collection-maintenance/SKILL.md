@@ -1,6 +1,6 @@
 ---
 name: sigmaos-metrics-collection-maintenance
-description: Maintain SigmaOS-metrics-collection (system): Metrics Collection
+description: "Maintain SigmaOS-metrics-collection (system): Metrics Collection"
 ---
 
 # SigmaOS-metrics-collection Maintenance & Parity Skill
