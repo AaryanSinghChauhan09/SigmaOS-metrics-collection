@@ -7,7 +7,7 @@ description = "Metrics Collection"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-metrics-collection"]
 depends_on = []
 
 [maturity]
