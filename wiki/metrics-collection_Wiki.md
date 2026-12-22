@@ -4,7 +4,7 @@ Metrics Collection
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-metrics-collection`
 - **Maturity:** Implemented
 - **Language:** rust
 
