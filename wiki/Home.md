@@ -1,10 +1,10 @@
 # SigmaOS-metrics-collection
 
-Metrics Collection
+Metrics collection — backend-dispatch library for SigmaOS observability components
 
 ## Overview
 
-`SigmaOS-metrics-collection` — Metrics Collection. It follows the fleet-wide
+`SigmaOS-metrics-collection` — Metrics collection — backend-dispatch library for SigmaOS observability components. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

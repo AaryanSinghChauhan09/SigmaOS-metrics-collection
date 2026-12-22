@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-metrics-collection
-- **Description:** Metrics Collection
+- **Description:** Metrics collection — backend-dispatch library for SigmaOS observability components
 - **Implementation:** Rust — 4 source file(s), ~427 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

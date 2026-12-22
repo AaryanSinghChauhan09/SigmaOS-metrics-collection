@@ -1,6 +1,6 @@
 # SigmaOS-metrics-collection Component Wiki
 
-Metrics Collection
+Metrics collection — backend-dispatch library for SigmaOS observability components
 
 ## Component contract
 

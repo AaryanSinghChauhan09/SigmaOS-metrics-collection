@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Metrics Collection
+- **Description:** Metrics collection — backend-dispatch library for SigmaOS observability components
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-metrics-collection` · Version `0.1.0` · Kind `observability` · Category `Observability`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

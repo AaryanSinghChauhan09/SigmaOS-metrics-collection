@@ -1,6 +1,6 @@
 # SigmaOS-metrics-collection
 
-- **Description:** Metrics Collection
+- **Description:** Metrics collection — backend-dispatch library for SigmaOS observability components
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~417 non-empty LOC
 - **Tests:** `tests/` present

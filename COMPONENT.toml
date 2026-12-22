@@ -3,7 +3,7 @@ name = "SigmaOS-metrics-collection"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Metrics Collection"
+description = "Metrics collection — backend-dispatch library for SigmaOS observability components"
 upstream = []
 
 [contract]
