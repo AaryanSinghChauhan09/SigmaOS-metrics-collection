@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Metrics collection — backend-dispatch library for SigmaOS observability components"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
